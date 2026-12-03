@@ -1,0 +1,2 @@
+admin|admin123|ADMIN|System Administrator
+teacher|teacher123|TEACHER|Default Teacher
